@@ -1,0 +1,7 @@
+https://example.com/
+https://www.iana.org/domains/example
+https://news.ycombinator.com/
+https://www.google.com/
+https://www.ibm.com/
+https://www.dell.com/
+https://www.microsoft.com/

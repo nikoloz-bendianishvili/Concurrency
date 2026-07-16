@@ -1,0 +1,16 @@
+https://example.com/
+https://www.iana.org/domains/example
+https://www.wikipedia.org/
+https://www.openstreetmap.org/
+https://www.gnu.org/
+https://www.apache.org/
+https://www.eclipse.org/
+https://www.oracle.com/java/
+ptth/:/syntaxerror.com/
+https://docs.oracle.com/
+https://github.com/
+https://openjdk.org/
+https://maven.apache.org/
+https://junit.org/
+https://www.jetbrains.com/idea/
+https://www.gnu.org/software/bash/
